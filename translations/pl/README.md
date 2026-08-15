@@ -68,7 +68,7 @@ Każda lekcja zawiera także sekcję "Kontynuuj naukę" z dodatkowymi narzędzia
 
 Stworzyliśmy lekcję **[Konfiguracja kursu](./00-course-setup/README.md?WT.mc_id=academic-105485-koreyst)**, która pomoże Ci w konfiguracji środowiska programistycznego.
 
-Nie zapomnij [oznaczyć (🌟) to repozytorium gwiazdką](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars?WT.mc_id=academic-105485-koreyst), aby łatwiej było je znaleźć później.
+Nie zapomnij [oznaczyć to repozytorium gwiazdką (🌟)](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars?WT.mc_id=academic-105485-koreyst), aby łatwiej było je znaleźć później.
 
 ## 🧠 Gotowy do wdrożenia?
 
@@ -103,7 +103,6 @@ Masz sugestie lub znalazłeś błędy ortograficzne albo w kodzie? [Zgłoś prob
 | 01  | [Wprowadzenie do Generatywnej AI i LLM](./01-introduction-to-genai/README.md?WT.mc_id=academic-105485-koreyst)                                   | **Nauka:** Zrozumienie, czym jest Generatywna AI i jak działają duże modele językowe (LLM).     | [Wideo](https://aka.ms/gen-ai-lesson-1-gh?WT.mc_id=academic-105485-koreyst)  | [Dowiedz się więcej](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
 | 02  | [Eksploracja i porównanie różnych LLM](./02-exploring-and-comparing-different-llms/README.md?WT.mc_id=academic-105485-koreyst)                    | **Nauka:** Jak wybrać odpowiedni model do swojego przypadku użycia                            | [Wideo](https://aka.ms/gen-ai-lesson2-gh?WT.mc_id=academic-105485-koreyst)   | [Dowiedz się więcej](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
 | 03  | [Odpowiedzialne wykorzystanie Generatywnej AI](./03-using-generative-ai-responsibly/README.md?WT.mc_id=academic-105485-koreyst)                    | **Nauka:** Jak odpowiedzialnie tworzyć aplikacje Generatywnej AI                              | [Wideo](https://aka.ms/gen-ai-lesson3-gh?WT.mc_id=academic-105485-koreyst)   | [Dowiedz się więcej](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
-
 | 04  | [Zrozumienie podstaw inżynierii promptów](./04-prompt-engineering-fundamentals/README.md?WT.mc_id=academic-105485-koreyst)             | **Naucz się:** Praktyczne najlepsze praktyki inżynierii promptów                                  | [Wideo](https://aka.ms/gen-ai-lesson4-gh?WT.mc_id=academic-105485-koreyst)  | [Dowiedz się więcej](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
 | 05  | [Tworzenie zaawansowanych promptów](./05-advanced-prompts/README.md?WT.mc_id=academic-105485-koreyst)                                      | **Naucz się:** Jak stosować techniki inżynierii promptów, które poprawiają wynik twoich promptów  | [Wideo](https://aka.ms/gen-ai-lesson5-gh?WT.mc_id=academic-105485-koreyst)  | [Dowiedz się więcej](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
 | 06  | [Budowanie aplikacji do generowania tekstu](./06-text-generation-apps/README.md?WT.mc_id=academic-105485-koreyst)                          | **Zbuduj:** Aplikację generującą tekst przy użyciu Azure OpenAI / OpenAI API                     | [Wideo](https://aka.ms/gen-ai-lesson6-gh?WT.mc_id=academic-105485-koreyst)  | [Dowiedz się więcej](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) |
